@@ -1,0 +1,231 @@
+{
+	"info": {
+		"_postman_id": "f802fa09-3952-490b-a9fe-a228036d3c57",
+		"name": "5009:Assignment_task",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12396403"
+	},
+	"item": [
+		{
+			"name": "http://localhost:5009/api/register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"name\": \"Pradosh Mukherjee\",\r\n            \"email\": \"pcm79@yopmail.com\",\r\n            \"password\": \"123456\",\r\n            \"phone\": \"9876543210\",\r\n            \"isAdmin\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/verify-email",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"email\": \"pcm79@yopmail.com\",\r\n            \"otp\": \"827660\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/verify-email",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"verify-email"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"email\": \"pcm79@yopmail.com\",\r\n            \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/reset-password-link",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"email\": \"pcm79@yopmail.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/reset-password-link",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"reset-password-link"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/reset-password/6958b6e86839a3032ce2a51e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOiI2O",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"password\": \"12345678\",\r\n            \"confirm_password\":\"12345678\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/reset-password/6958b6e86839a3032ce2a51e/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOiI2OTU4YjZlODY4MzlhMzAzMmNlMmE1MWUiLCJpYXQiOjE3Njc0MjIyNzQsImV4cCI6MTc2NzQyMzQ3NH0.BEUzsLFhkeDl6Pnks2zjKlX6js8amA_lWbEvTRGoqAM",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"reset-password",
+						"6958b6e86839a3032ce2a51e",
+						"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOiI2OTU4YjZlODY4MzlhMzAzMmNlMmE1MWUiLCJpYXQiOjE3Njc0MjIyNzQsImV4cCI6MTc2NzQyMzQ3NH0.BEUzsLFhkeDl6Pnks2zjKlX6js8amA_lWbEvTRGoqAM"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/update-password",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTU4YjZlODY4MzlhMzAzMmNlMmE1MWUiLCJuYW1lIjoiUHJhZG9zaCBNdWtoZXJqZWUiLCJlbWFpbCI6InBjbTc5QHlvcG1haWwuY29tIiwicGhvbmUiOiI5ODc2NTQzMjEwIiwiaWF0IjoxNzY3NDIyMTc1LCJleHAiOjE3Njc0MjU3NzV9.YBbMP3oQnrUP-tAuOeUtbWbv1_RLIAFxpyhyf70PzZI",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"user_id\": \"6958b6e86839a3032ce2a51e\",\r\n            \"password\":\"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/update-password",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"update-password"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5009/api/dashboard",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTU4YjZlODY4MzlhMzAzMmNlMmE1MWUiLCJuYW1lIjoiUHJhZG9zaCBNdWtoZXJqZWUiLCJlbWFpbCI6InBjbTc5QHlvcG1haWwuY29tIiwicGhvbmUiOiI5ODc2NTQzMjEwIiwiaWF0IjoxNzY3NDIyMTc1LCJleHAiOjE3Njc0MjU3NzV9.YBbMP3oQnrUP-tAuOeUtbWbv1_RLIAFxpyhyf70PzZI",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n            \"user_id\": \"6958b6e86839a3032ce2a51e\",\r\n            \"password\":\"123456\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5009/api/dashboard",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5009",
+					"path": [
+						"api",
+						"dashboard"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
